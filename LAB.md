@@ -16,7 +16,7 @@ A log store is not a place you read, it is a database you **ask**. LogQL, its qu
 > - Write `REPORT.md` from the evidence: what, when, who, and what logs cannot tell you
 > - Tear down and prove it
 
-**Time:** 90-105 min | **Cost:** free | **You need:** Docker, Python 3 with PyYAML (`python3 -m pip install pyyaml`) and a terminal. On Windows use WSL.
+**Time:** 90-105 min | **Cost:** free | **You need:** Docker, Python 3 with PyYAML (`sudo apt-get install -y python3-yaml` on Ubuntu) and a terminal. On Windows use WSL.
 
 ---
 

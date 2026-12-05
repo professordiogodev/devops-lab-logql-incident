@@ -8,7 +8,7 @@ passed = failed = 0
 try:
     import yaml
 except ImportError:
-    sys.exit("PyYAML is missing:  python3 -m pip install pyyaml")
+    sys.exit("PyYAML is missing:  sudo apt-get install -y python3-yaml")
 
 W = json.load(open(".lab/.window.json"))
 REF = {
