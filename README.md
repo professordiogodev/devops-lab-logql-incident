@@ -51,6 +51,8 @@ Fork this repository, clone your fork and run:
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 It starts Loki and Grafana in containers and pushes about ten thousand log lines. Open Grafana at http://localhost:3198 (no login) and go to **Explore**, data source **Loki**, switch the editor to **Code** and run:
 
 ```text
