@@ -6,6 +6,9 @@
 | **Cost** | free on your own machine |
 | **You need** | Docker, Python 3 with PyYAML (`sudo apt-get install -y python3-yaml` on Ubuntu) and a terminal (on Windows use WSL) |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -22,7 +25,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=522761d4" width="300" alt="Three layers of a LogQL query: streams, filters, numbers"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=ca5458c5" width="300" alt="Three layers of a LogQL query: streams, filters, numbers"></p>
 
 This is a pairing session. Tomás is the on-call engineer who was away when it happened, and Support has just forwarded three angry e-mails to both of you:
 
